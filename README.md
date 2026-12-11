@@ -11,3 +11,10 @@ The manually dispatched **Mobile runner smoke** starts one device per platform i
 - [Pinned Android emulator action](https://github.com/ReactiveCircus/android-emulator-runner/tree/a421e43855164a8197daf9d8d40fe71c6996bb0d)
 - [GitHub macOS 15 runner image](https://github.com/actions/runner-images/blob/main/images/macos/macos-15-arm64-Readme.md)
 
+
+## Factory campaign workflow
+
+`agent-testers.yml` and its runtime files come from [mobile-agent-testers revision 8922361](https://github.com/pierridotite/mobile-agent-testers/tree/892236153e3d0e1788267588dbff41456d2d5f6e) under the included MIT license. The campaign accepts manual or Factory dispatch. It stops at setup until this repository has its own results encryption public key. Model campaigns also need an approved model endpoint and a scoped workflow secret.
+
+- [Upstream workflow privacy model](https://github.com/pierridotite/mobile-agent-testers/blob/892236153e3d0e1788267588dbff41456d2d5f6e/PRIVACY.md)
+- [GitHub tag lookup for Factory dispatch](https://docs.github.com/en/rest/git/refs#get-a-reference)
