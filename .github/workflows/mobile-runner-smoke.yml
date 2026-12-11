@@ -37,7 +37,8 @@ jobs:
           target: google_apis
           disable-animations: true
           emulator-boot-timeout: 420
-          script: adb shell getprop sys.boot_completed | grep -qxF 1 && adb shell am start -W -a android.settings.SETTINGS | grep -q '^Status: ok'
+          script: |
+            adb shell getprop sys.boot_completed | grep -qxF 1 && adb shell am start -W -a android.settings.SETTINGS | grep -q '^Status: ok'
   ios:
     name: iPhone simulator
     runs-on: macos-15
